@@ -1,0 +1,23 @@
+# Configuration Notion
+# Token d'authentification Notion (obtenu depuis https://www.notion.so/my-integrations)
+NOTION_TOKEN=your_notion_integration_token_here
+
+# ID de la base de données source (base de prospection)
+PROSPECTION_DB_ID=your_prospection_database_id_here
+
+# IDs des bases de données KPI de destination
+KPI_SITUATION_ACTUELLE_DB_ID=your_kpi_situation_actuelle_database_id_here
+KPI_EVOLUTION_DB_ID=your_kpi_evolution_database_id_here
+KPI_PREDICTIF_PIVOT_DB_ID=your_kpi_predictif_pivot_database_id_here
+KPI_OPERATIONNEL_DB_ID=your_kpi_operationnel_database_id_here
+KPI_PREDICTIF_SIGNAUX_DB_ID=your_kpi_predictif_signaux_database_id_here
+KPI_STRATEGIQUE_DB_ID=your_kpi_strategique_database_id_here
+
+# Instructions pour obtenir les IDs des bases de données:
+# 1. Ouvrir la base de données dans Notion
+# 2. L'URL sera de la forme: https://www.notion.so/workspace/DATABASE_ID?v=...
+# 3. Copier le DATABASE_ID (32 caractères alphanumériques)
+# 4. Pour le token, créer une intégration sur https://www.notion.so/my-integrations
+# 5. Partager chaque base de données avec l'intégration créée
+
+
